@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizzeria Da Tonino – Il gusto autentico di Napoli</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">🍕 Da Tonino</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Chi siamo</a></li>
+        <li><a href="#menu">Menù</a></li>
+        <li><a href="#gallery">Galleria</a></li>
+        <li><a href="#contact">Contatti</a></li>
+        <li><a href="#contact" class="btn-reserve">Prenota</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Dal 1987 · Napoli</p>
+      <h1>Il gusto autentico<br /><em>della pizza napoletana</em></h1>
+      <p class="hero-sub">Impasto a lunga lievitazione, ingredienti DOP e forno a legna.<br />Una tradizione di famiglia che si rinnova ogni sera.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary">Scopri il menù</a>
+        <a href="#contact" class="btn btn-outline">Prenota un tavolo</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scopri di più</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== STRIP HIGHLIGHTS ===== -->
+  <section class="highlights">
+    <div class="highlight-item">
+      <span class="hi-icon">🔥</span>
+      <strong>Forno a legna</strong>
+      <p>Cottura a 450 °C per 90 secondi</p>
+    </div>
+    <div class="highlight-item">
+      <span class="hi-icon">🌾</span>
+      <strong>Impasto 48h</strong>
+      <p>Lievitazione naturale, alta digeribilità</p>
+    </div>
+    <div class="highlight-item">
+      <span class="hi-icon">🍅</span>
+      <strong>Ingredienti DOP</strong>
+      <p>Pomodoro San Marzano · Mozzarella STG</p>
+    </div>
+    <div class="highlight-item">
+      <span class="hi-icon">🏆</span>
+      <strong>Premiati</strong>
+      <p>Miglior pizzeria del centro 2024</p>
+    </div>
+  </section>
+
+  <!-- ===== CHI SIAMO ===== -->
+  <section id="about" class="about">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Il nostro forno a legna" loading="lazy" />
+      <div class="about-badge">
+        <span class="badge-num">37</span>
+        <span class="badge-txt">anni di<br/>tradizione</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-label">La nostra storia</p>
+      <h2>Una famiglia,<br />una passione</h2>
+      <p>Tutto è iniziato nel 1987 quando Tonino Esposito aprì le porte del suo piccolo locale nel cuore del Quartiere Spagnolo. Oggi, tre generazioni dopo, portiamo avanti la stessa ricetta: rispetto per la tradizione napoletana, materie prime di eccellenza e tanto amore.</p>
+      <p>Il nostro forno a legna, costruito da artigiani locali, raggiunge i 450 °C per garantire quella cottura fulminea che rende la pizza napoletana unica al mondo: bordi alti e soffici, centro sottile e fragrante.</p>
+      <ul class="about-list">
+        <li>✅ Oltre 30 varietà di pizza</li>
+        <li>✅ Ingredienti certificati DOP e IGP</li>
+        <li>✅ Carta dei vini selezionata</li>
+        <li>✅ Dolci artigianali fatti in casa</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu" class="menu-section">
+    <div class="section-header">
+      <p class="section-label">Da gustare</p>
+      <h2>Il nostro menù</h2>
+      <p class="section-sub">Tutte le nostre pizze sono preparate con impasto a lievitazione naturale 48h e cotte nel forno a legna.</p>
+    </div>
+
+    <!-- Tab switcher -->
+    <div class="menu-tabs">
+      <button class="tab active" data-tab="pizze">🍕 Pizze</button>
+      <button class="tab" data-tab="antipasti">🥗 Antipasti</button>
+      <button class="tab" data-tab="dolci">🍮 Dolci</button>
+      <button class="tab" data-tab="bevande">🍷 Bevande</button>
+    </div>
+
+    <!-- PIZZE -->
+    <div class="menu-grid active" id="tab-pizze">
+      <div class="menu-category">
+        <h3 class="cat-title">Le Classiche</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Margherita</strong>
+              <p>Pomodoro San Marzano DOP, Fior di latte, Basilico fresco, Olio EVO</p>
+              <span class="badge-tag">Classica</span>
+            </div>
+            <span class="item-price">€ 8,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Marinara</strong>
+              <p>Pomodoro San Marzano DOP, Aglio, Origano, Olio EVO</p>
+              <span class="badge-tag">Vegana</span>
+            </div>
+            <span class="item-price">€ 7,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Quattro Formaggi</strong>
+              <p>Fior di latte, Gorgonzola, Parmigiano Reggiano 24m, Provola affumicata</p>
+            </div>
+            <span class="item-price">€ 11,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Capricciosa</strong>
+              <p>Pomodoro, Fior di latte, Prosciutto cotto, Funghi porcini, Olive, Carciofi</p>
+            </div>
+            <span class="item-price">€ 12,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Diavola</strong>
+              <p>Pomodoro, Fior di latte, Salame piccante calabrese, Peperoncino</p>
+              <span class="badge-tag badge-hot">🌶 Piccante</span>
+            </div>
+            <span class="item-price">€ 10,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Napoli</strong>
+              <p>Pomodoro, Fior di latte, Acciughe del Cantabrico, Capperi di Pantelleria</p>
+            </div>
+            <span class="item-price">€ 10,00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <h3 class="cat-title">Le Speciali</h3>
+        <div class="menu-items">
+          <div class="menu-item featured">
+            <div class="item-info">
+              <strong>Tonino's Special <span class="chef-badge">Chef's pick</span></strong>
+              <p>Crema di pistacchio, Fior di latte, Mortadella IGP, Granella di pistacchio, Limone</p>
+            </div>
+            <span class="item-price">€ 14,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Bufala e Prosciutto</strong>
+              <p>Pomodoro, Mozzarella di Bufala Campana DOP, Prosciutto crudo San Daniele 24m, Rucola, Grana</p>
+            </div>
+            <span class="item-price">€ 15,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Tartufo Nero</strong>
+              <p>Crema di tartufo nero, Fior di latte, Funghi misti, Scaglie di Parmigiano</p>
+              <span class="badge-tag">Stagionale</span>
+            </div>
+            <span class="item-price">€ 16,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Salmone e Avocado</strong>
+              <p>Crema di avocado, Salmone affumicato norvegese, Fiocchi di latte, Lime</p>
+            </div>
+            <span class="item-price">€ 15,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Nduja e Stracchino</strong>
+              <p>Stracchino, Nduja di Spilinga, Cipolla caramellata, Miele di acacia</p>
+              <span class="badge-tag badge-hot">🌶 Piccante</span>
+            </div>
+            <span class="item-price">€ 13,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Vegana del Giardino</strong>
+              <p>Crema di zucchine, Verdure grigliate, Rucola, Pomodorini, Olio al basilico</p>
+              <span class="badge-tag">Vegana</span>
+            </div>
+            <span class="item-price">€ 12,00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANTIPASTI -->
+    <div class="menu-grid" id="tab-antipasti">
+      <div class="menu-category" style="grid-column: 1 / -1">
+        <h3 class="cat-title">Antipasti e Fritti</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Frittura napoletana</strong>
+              <p>Montanara, Crocchè di patate, Frittatina di pasta, Zeppoline</p>
+            </div>
+            <span class="item-price">€ 10,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Bruschette miste (3 pz)</strong>
+              <p>Pomodoro fresco, Nduja, Ricotta e alici</p>
+            </div>
+            <span class="item-price">€ 7,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Burrata con prosciutto</strong>
+              <p>Burrata pugliese 200g, Prosciutto di Parma 24m, Rucola, Pomodorini datterino</p>
+            </div>
+            <span class="item-price">€ 13,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Mozzarella in carrozza (2 pz)</strong>
+              <p>Mozzarella di bufala, Pane brioche, Acciughe, Salsa di pomodoro</p>
+            </div>
+            <span class="item-price">€ 9,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Antipasto del pizzaiolo</strong>
+              <p>Selezione di salumi napoletani, formaggi campani, olive, friarielli sott'olio</p>
+            </div>
+            <span class="item-price">€ 16,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Polpette al sugo (3 pz)</strong>
+              <p>Polpette di manzo e maiale, ragù napoletano, pane casereccio</p>
+            </div>
+            <span class="item-price">€ 9,00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DOLCI -->
+    <div class="menu-grid" id="tab-dolci">
+      <div class="menu-category" style="grid-column: 1 / -1">
+        <h3 class="cat-title">Dolci artigianali</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Babà al rum</strong>
+              <p>Ricetta originale napoletana, crema chantilly, amarena</p>
+              <span class="badge-tag">Fatto in casa</span>
+            </div>
+            <span class="item-price">€ 6,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Sfogliatella riccia</strong>
+              <p>Con ricotta e canditi, servita tiepida</p>
+              <span class="badge-tag">Fatto in casa</span>
+            </div>
+            <span class="item-price">€ 4,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Tiramisù della casa</strong>
+              <p>Con savoiardi, mascarpone, caffè napoletano, cacao</p>
+            </div>
+            <span class="item-price">€ 6,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Tortino al cioccolato</strong>
+              <p>Cuore fondente, gelato alla vaniglia, coulis ai frutti rossi</p>
+            </div>
+            <span class="item-price">€ 7,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Gelato artigianale (2 gusti)</strong>
+              <p>Selezione del giorno, coni o coppetta</p>
+            </div>
+            <span class="item-price">€ 4,50</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BEVANDE -->
+    <div class="menu-grid" id="tab-bevande">
+      <div class="menu-category">
+        <h3 class="cat-title">Vini</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Falanghina del Sannio DOC</strong>
+              <p>Bianco – Campania · Bottiglia 75cl</p>
+            </div>
+            <span class="item-price">€ 18,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Aglianico del Vulture DOC</strong>
+              <p>Rosso – Basilicata · Bottiglia 75cl</p>
+            </div>
+            <span class="item-price">€ 22,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Prosecco Valdobbiadene DOCG</strong>
+              <p>Spumante · Bottiglia 75cl</p>
+            </div>
+            <span class="item-price">€ 20,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Vino della casa</strong>
+              <p>Rosso / Bianco · Caraffa 500ml</p>
+            </div>
+            <span class="item-price">€ 8,00</span>
+          </div>
+        </div>
+      </div>
+      <div class="menu-category">
+        <h3 class="cat-title">Birre &amp; Analcoliche</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Birra Nastro Azzurro</strong>
+              <p>33cl / 66cl</p>
+            </div>
+            <span class="item-price">€ 3,50 / € 5,50</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Birra artigianale alla spina</strong>
+              <p>Bionda locale · 33cl / 50cl</p>
+            </div>
+            <span class="item-price">€ 4,00 / € 5,50</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Acqua minerale</strong>
+              <p>Naturale / Frizzante · 50cl / 1L</p>
+            </div>
+            <span class="item-price">€ 1,50 / € 2,50</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Bevande gassate / centrifugati</strong>
+              <p>Coca-Cola, Fanta, Sprite · succhi freschi</p>
+            </div>
+            <span class="item-price">€ 2,50 / € 4,00</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info">
+              <strong>Caffè napoletano</strong>
+              <p>Espresso / Macchiato / Corretto</p>
+            </div>
+            <span class="item-price">€ 1,20</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="menu-note">* I prezzi sono IVA inclusa. Coperto € 2,00 a persona. Allergeni disponibili su richiesta.</p>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-header">
+      <p class="section-label">I nostri scatti</p>
+      <h2>Galleria</h2>
+      <p class="section-sub">Ogni pizza è un'opera d'arte. Sfoglia le nostre creazioni.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gal-item gal-wide">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900&q=80" alt="Pizza margherita napoletana" loading="lazy" />
+        <div class="gal-overlay"><span>Margherita DOP</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&q=80" alt="Forno a legna" loading="lazy" />
+        <div class="gal-overlay"><span>Forno a legna</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80" alt="Pizza alla diavola" loading="lazy" />
+        <div class="gal-overlay"><span>Diavola</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?w=600&q=80" alt="Pizzaiolo al lavoro" loading="lazy" />
+        <div class="gal-overlay"><span>Il pizzaiolo</span></div>
+      </div>
+      <div class="gal-item gal-wide">
+        <img src="https://images.unsplash.com/photo-1600628421055-4d30de868b8f?w=900&q=80" alt="Interno del ristorante" loading="lazy" />
+        <div class="gal-overlay"><span>Il nostro locale</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=600&q=80" alt="Pizza quattro formaggi" loading="lazy" />
+        <div class="gal-overlay"><span>Quattro Formaggi</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=600&q=80" alt="Impasto pizza" loading="lazy" />
+        <div class="gal-overlay"><span>L'impasto</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1432139509613-5c4255815697?w=600&q=80" alt="Dolci napoletani" loading="lazy" />
+        <div class="gal-overlay"><span>Dolci della casa</span></div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lb-close" id="lb-close">✕</button>
+      <button class="lb-prev" id="lb-prev">‹</button>
+      <button class="lb-next" id="lb-next">›</button>
+      <img id="lb-img" src="" alt="" />
+      <p id="lb-caption"></p>
+    </div>
+  </section>
+
+  <!-- ===== CTA STRIP ===== -->
+  <section class="cta-strip">
+    <div class="cta-content">
+      <h2>Pronti a vivere l'esperienza Da Tonino?</h2>
+      <p>Prenota il tuo tavolo e assapora la vera pizza napoletana</p>
+      <a href="#contact" class="btn btn-primary btn-lg">Prenota ora</a>
+    </div>
+  </section>
+
+  <!-- ===== CONTATTI ===== -->
+  <section id="contact" class="contact-section">
+    <div class="section-header">
+      <p class="section-label">Vieni a trovarci</p>
+      <h2>Contatti &amp; Prenotazioni</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="info-block">
+          <div class="info-icon">📍</div>
+          <div>
+            <strong>Dove siamo</strong>
+            <p>Via Toledo 123, 80132 Napoli (NA)</p>
+            <a href="#" class="map-link">Apri su Google Maps →</a>
+          </div>
+        </div>
+        <div class="info-block">
+          <div class="info-icon">🕐</div>
+          <div>
+            <strong>Orari</strong>
+            <p>Martedì – Venerdì: 12:00–15:00 / 19:00–23:30</p>
+            <p>Sabato – Domenica: 12:00–24:00</p>
+            <p class="closed">Lunedì: chiuso</p>
+          </div>
+        </div>
+        <div class="info-block">
+          <div class="info-icon">📞</div>
+          <div>
+            <strong>Telefono</strong>
+            <p><a href="tel:+390812345678">081 234 5678</a></p>
+            <p><a href="https://wa.me/393391234567">WhatsApp: 339 123 4567</a></p>
+          </div>
+        </div>
+        <div class="info-block">
+          <div class="info-icon">📧</div>
+          <div>
+            <strong>Email</strong>
+            <p><a href="mailto:info@pizzeriadatonino.it">info@pizzeriadatonino.it</a></p>
+          </div>
+        </div>
+        <div class="social-row">
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="TripAdvisor">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135A5.96 5.96 0 000 12.59a5.984 5.984 0 005.984 5.984 5.96 5.96 0 004.075-1.608l1.947 2.116 1.947-2.116a5.96 5.96 0 004.075 1.608A5.984 5.984 0 0024 12.59a5.96 5.96 0 00-1.963-4.407L24 6.648h-4.361c-2.307-1.569-4.975-2.353-7.633-2.353zM6.004 9.21a3.38 3.38 0 110 6.76 3.38 3.38 0 010-6.76zm12.004 0a3.38 3.38 0 110 6.76 3.38 3.38 0 010-6.76zm-12.004 1.353a2.027 2.027 0 100 4.054 2.027 2.027 0 000-4.054zm12.004 0a2.027 2.027 0 100 4.054 2.027 2.027 0 000-4.054z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contact-form">
+          <h3>Prenota un tavolo</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome">Nome e cognome *</label>
+              <input type="text" id="nome" name="nome" placeholder="Mario Rossi" required />
+            </div>
+            <div class="form-group">
+              <label for="tel">Telefono *</label>
+              <input type="tel" id="tel" name="tel" placeholder="+39 333 123 4567" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="data">Data *</label>
+              <input type="date" id="data" name="data" required />
+            </div>
+            <div class="form-group">
+              <label for="ora">Ora *</label>
+              <select id="ora" name="ora" required>
+                <option value="">Seleziona orario</option>
+                <option>12:00</option><option>12:30</option><option>13:00</option>
+                <option>13:30</option><option>19:00</option><option>19:30</option>
+                <option>20:00</option><option>20:30</option><option>21:00</option>
+                <option>21:30</option><option>22:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="persone">Numero di persone *</label>
+              <select id="persone" name="persone" required>
+                <option value="">Quante persone?</option>
+                <option>1</option><option>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6</option><option>7</option><option>8+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="mario@esempio.it" />
+            </div>
+          </div>
+          <div class="form-group full">
+            <label for="note">Note speciali</label>
+            <textarea id="note" name="note" rows="3" placeholder="Allergie, esigenze particolari, occasioni speciali..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Invia prenotazione</button>
+          <div class="form-success" id="form-success">
+            ✅ Prenotazione inviata! Ti contatteremo presto per la conferma.
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Mappa placeholder -->
+    <div class="map-container">
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=14.24,40.83,14.27,40.85&layer=mapnik&marker=40.8400,14.2530"
+        width="100%" height="350" style="border:0;" loading="lazy"
+        title="Mappa Pizzeria Da Tonino"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">🍕 Da Tonino</span>
+        <p>La vera pizza napoletana<br />dal 1987</p>
+      </div>
+      <div class="footer-links">
+        <strong>Naviga</strong>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Chi siamo</a></li>
+          <li><a href="#menu">Menù</a></li>
+          <li><a href="#gallery">Galleria</a></li>
+          <li><a href="#contact">Contatti</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <strong>Info legali</strong>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Allergeni</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <strong>Contatti</strong>
+        <ul>
+          <li>Via Toledo 123, Napoli</li>
+          <li><a href="tel:+390812345678">081 234 5678</a></li>
+          <li><a href="mailto:info@pizzeriadatonino.it">info@pizzeriadatonino.it</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Pizzeria Da Tonino · P.IVA 01234567890 · Tutti i diritti riservati</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
