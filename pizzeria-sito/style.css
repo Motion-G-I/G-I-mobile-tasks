@@ -179,7 +179,7 @@ ul  { list-style: none; }
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600&q=80');
+  background-image: url('img/forno.jpg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -558,7 +558,7 @@ ul  { list-style: none; }
   color: #fff;
   text-align: center;
   padding: 5rem 1.5rem;
-  background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1600&q=80');
+  background-image: url('img/diavola.jpg');
   background-size: cover;
   background-position: center;
   position: relative;
